@@ -115,7 +115,7 @@ def generate_ai_advisory(company_name: str, forecasts: List[ScenarioForecast]) -
 
         return points[:3]
 
-    except Exception as e:v
+    except Exception as e:
         print(f"Gemini API Error: {e}")
         return [
             "Maintain current dividend yield given strong cash flow in the Base Case.",
