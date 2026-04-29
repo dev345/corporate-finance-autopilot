@@ -1,8 +1,8 @@
 # Corporate Finance Autopilot
 
-This is my solo project for the hackathon this weekend. It is an AI finance tool that pulls public company data, builds a quick financial model, and gives strategic business advice.
+This is a  project for the hackathon this weekend. It is an AI finance tool that pulls public company data, builds a quick financial model, and gives strategic business advice.
 
-I wanted to keep it simple and defensible so it runs fast and doesn't break during judging.
+we wanted to keep it simple and defensible so it runs fast and doesn't break during judging.
 
 ## Tech Stack Used
 * **Frontend:** NextJS, TailwindCSS, and Recharts
