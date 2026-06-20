@@ -3,6 +3,7 @@
 This is a  project for the hackathon this weekend. It is an AI finance tool that pulls public company data, builds a quick financial model, and gives strategic business advice.
 
 we wanted to keep it simple and defensible so it runs fast and doesn't break during judging.
+<img width="1506" height="615" alt="image" src="https://github.com/user-attachments/assets/fd9d497f-ee9b-4ab7-81f3-108747ddb99b" />
 
 ## Tech Stack Used
 * **Frontend:** NextJS, TailwindCSS, and Recharts
